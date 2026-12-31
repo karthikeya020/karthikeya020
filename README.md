@@ -1,4 +1,4 @@
-# Hi, I'm Krishna
+# Hi, I'm Karthikeya
 
 I'm in my third year of AI and Data Science at Amrita, Faridabad. I also finished a minor in the same subject at IIT Mandi last year.
 
