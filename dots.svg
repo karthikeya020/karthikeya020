@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 222" role="img" aria-label="1,260 dots, one per vehicle. 213 are red, then all but 44 fade to grey.">
+<style>path{fill:none;stroke-linecap:round;stroke:#e5674f;stroke-width:6.4}.f{opacity:0;animation:f 16s linear infinite}@keyframes f{0%{opacity:0}5%,24%{opacity:1}29%,to{opacity:0}}@media(prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse" x="3" y="3"><circle cx="6" cy="6" r="1.9" fill="#7d8590" opacity=".42"/></pattern><path d="M3 3H843V219H3z" style="fill:url(#g);stroke:none"/>
+<path class="f" style="animation-delay:0.00s" d="M45 9h0M9 57h0M21 57h0M45 93h0M57 93h0M9 117h0M33 129h0M9 165h0M33 165h0M9 189h0M21 201h0M45 201h0"/>
+<path class="f" style="animation-delay:0.22s" d="M81 33h0M69 45h0M81 45h0M69 57h0M93 105h0M105 105h0M117 105h0M117 117h0M81 141h0M105 141h0M93 153h0M69 165h0M81 177h0M93 201h0M117 201h0M81 213h0"/>
+<path class="f" style="animation-delay:0.44s" d="M165 9h0M153 33h0M153 57h0M129 69h0M165 69h0M141 81h0M141 93h0M165 93h0M129 129h0M177 129h0M153 141h0M153 189h0M177 189h0M153 201h0"/>
+<path class="f" style="animation-delay:0.66s" d="M189 69h0M201 69h0M225 81h0M189 93h0M201 93h0M237 93h0M237 141h0M237 177h0M237 213h0"/>
+<path class="f" style="animation-delay:0.88s" d="M285 9h0M249 21h0M261 45h0M273 117h0M261 129h0M285 129h0M249 141h0M285 153h0M273 165h0"/>
+<path class="f" style="animation-delay:1.10s" d="M309 9h0M309 21h0M309 57h0M345 57h0M345 93h0M333 117h0M345 117h0M309 153h0M357 165h0M345 201h0"/>
+<path class="f" style="animation-delay:1.32s" d="M393 9h0M405 9h0M369 21h0M393 33h0M393 57h0M417 57h0M369 81h0M369 105h0M405 105h0M405 117h0M381 141h0M417 141h0M369 213h0"/>
+<path class="f" style="animation-delay:1.54s" d="M465 45h0M465 57h0M477 57h0M477 93h0M429 105h0M477 117h0M441 129h0M477 141h0M429 201h0M429 213h0M477 213h0"/>
+<path class="f" style="animation-delay:1.76s" d="M537 21h0M489 33h0M525 45h0M489 105h0M513 153h0M525 153h0M501 201h0"/>
+<path class="f" style="animation-delay:1.98s" d="M549 9h0M585 9h0M549 21h0M561 21h0M573 33h0M585 45h0M549 93h0M561 93h0M573 93h0M585 129h0M561 141h0M573 141h0M561 153h0M585 153h0M549 165h0M549 177h0M585 177h0M549 189h0M561 201h0"/>
+<path class="f" style="animation-delay:2.20s" d="M609 45h0M633 105h0M657 129h0M645 141h0M633 165h0M633 201h0"/>
+<path class="f" style="animation-delay:2.42s" d="M669 9h0M693 33h0M681 45h0M681 57h0M693 57h0M705 69h0M681 81h0M693 81h0M705 81h0M717 81h0M681 117h0M669 129h0M693 153h0M693 165h0M705 165h0M705 177h0M693 213h0M705 213h0"/>
+<path class="f" style="animation-delay:2.64s" d="M741 9h0M741 21h0M741 45h0M753 57h0M765 57h0M753 69h0M729 81h0M777 81h0M729 93h0M741 93h0M753 93h0M741 105h0M765 141h0M765 153h0M765 201h0"/>
+<path class="f" style="animation-delay:2.86s" d="M837 45h0M813 69h0M837 93h0M789 153h0M825 153h0M801 177h0M789 189h0M825 189h0M789 201h0M837 201h0"/>
+<path d="M621 9h0M753 9h0M813 9h0M81 21h0M381 21h0M717 21h0M801 21h0M549 33h0M129 57h0M597 57h0M801 57h0M21 69h0M105 69h0M633 69h0M657 69h0M573 81h0M837 81h0M213 93h0M297 93h0M333 93h0M621 93h0M789 93h0M141 105h0M261 105h0M273 105h0M297 105h0M705 105h0M69 117h0M297 117h0M789 117h0M825 117h0M57 129h0M153 129h0M801 129h0M33 141h0M693 141h0M477 153h0M693 177h0M333 189h0M537 189h0M741 189h0M129 201h0M189 213h0M645 213h0"/>
+</svg>
